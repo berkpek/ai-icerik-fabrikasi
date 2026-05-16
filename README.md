@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🚀 AI İçerik Fabrikası (Smart Merchandising AI)
 
-# Run and deploy your AI Studio app
+Google AI Studio ve **Gemini 1.5 Flash** modelinin gücünü kullanarak geliştirilmiş, e-ticaret satıcıları için hepsi bir arada pazarlama ve analiz asistanı.
 
-This contains everything you need to run your app locally.
+## 🌟 Öne Çıkan Özellikler
+- **Akıllı Teknik Analiz:** Ürün adından ve açıklamasından otomatik kategori ve teknik özellik çıkarımı.
+- **Visual Prompt Engine:** Görsel yapay zekalar (Midjourney, DALL-E, Leonardo.ai) için profesyonel reklam fotoğrafçılığı komutları üretimi.
+- **Social Media Scripting:** Reels ve TikTok için saniyelik, kanca (hook) cümleli senaryo kurgusu.
 
-View your app in AI Studio: https://ai.studio/apps/22405200-a432-4bef-863c-6aaf0f933b38
+## 🛠️ Teknik Altyapı
+- **Frontend:** React.js & Vite
+- **AI Model:** Google Gemini 1.5 Flash API
+- **Prompt Engineering:** Structured Output (JSON) mimarisi ile tutarlı veri akışı.
 
-## Run Locally
+## 📈 Proje Vizyonu
+Bu proje, geleneksel e-ticaret yönetim panellerine yapay zeka katmanı ekleyerek içerik üretim maliyetlerini düşürmeyi ve pazarlama hızını artırmayı hedefler. Geliştirdiğim diğer e-ticaret projelerine bir "akıllı modül" olarak entegre edilebilir yapıdadır.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📸 Örnek Çıktı (Akıllı Termos Testi)
+- **Kategori:** Akıllı Yaşam ve Mutfak Teknolojileri
+- **Görsel Direktifi:** "High-end product photography of a minimalist matte black smart thermos..."
+- **Video Kurgusu:** 15 saniyelik dinamik tanıtım senaryosu.
