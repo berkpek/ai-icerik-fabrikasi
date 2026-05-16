@@ -1,0 +1,6 @@
+{
+  "name": "Yapay Zeka İçerik Fabrikası",
+  "description": "Ürünlerinizi analiz eden, görsel promptları ve sosyal medya senaryoları oluşturan profesyonel dijital pazarlama asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
