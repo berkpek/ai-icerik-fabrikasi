@@ -15,7 +15,4 @@ Google AI Studio ve **Gemini 1.5 Flash** modelinin gücünü kullanarak gelişti
 ## 📈 Proje Vizyonu
 Bu proje, geleneksel e-ticaret yönetim panellerine yapay zeka katmanı ekleyerek içerik üretim maliyetlerini düşürmeyi ve pazarlama hızını artırmayı hedefler. Geliştirdiğim diğer e-ticaret projelerine bir "akıllı modül" olarak entegre edilebilir yapıdadır.
 
-## 📸 Örnek Çıktı (Akıllı Termos Testi)
-- **Kategori:** Akıllı Yaşam ve Mutfak Teknolojileri
-- **Görsel Direktifi:** "High-end product photography of a minimalist matte black smart thermos..."
-- **Video Kurgusu:** 15 saniyelik dinamik tanıtım senaryosu.
+
